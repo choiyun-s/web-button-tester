@@ -1,3 +1,34 @@
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=500&color=4169E1&center=true&vCenter=true&width=1100&height=130&lines=PROJECT+NOVA+2026;FAST+%7C+LIGHTWEIGHT+%7C+OPEN+SOURCE;BUILT+FOR+DEVELOPERS" alt="Project Nova 2026" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Status-ACTIVE-4169E1?style=for-the-badge&labelColor=1A1A1A" />
+<img src="https://img.shields.io/badge/Version-v1.0--2026-1A1A1A?style=for-the-badge&labelColor=4169E1" />
+<img src="https://img.shields.io/badge/Platform-Windows_10%2F11-4169E1?style=for-the-badge&labelColor=1A1A1A" />
+<img src="https://img.shields.io/badge/Stack-TypeScript_%2B_Node.js-1A1A1A?style=for-the-badge&labelColor=4169E1" />
+<img src="https://img.shields.io/badge/Auto_Update-4169E1?style=for-the-badge&labelColor=1A1A1A" />
+<img src="https://img.shields.io/badge/License-MIT-1A1A1A?style=for-the-badge&labelColor=4169E1" />
+
+</div>
+
+<br/>
+
+# ⚡ PROJECT NOVA 2026
+
+**Fast, Lightweight, Open Source.**
+
+Works on Windows 10/11. Built with TypeScript + Node.js.
+
+---
+
+## 🔗 Download
+
+[![Download Project Nova](https://img.shields.io/badge/DOWNLOAD-HERE-4169E1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)   
+
+⭐
+
 # Web Button Tester (웹 버튼 동작 테스트 도구)
 
 웹페이지에서 특정 텍스트를 가진 버튼(예: `"참여"`)이 **무작위 위치나 변경된 레이아웃**에 배치되더라도, HTML(DOM) 구조를 기반으로 정확히 찾아 클릭하고 결과를 검증하는 간단한 GUI 테스트 도구입니다.
