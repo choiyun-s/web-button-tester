@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>웹 버튼 동작 테스트 샘플 페이지</title>
+  <style>
+    body {
+      font-family: "Malgun Gothic", sans-serif;
+      background: #f5f2eb;
+      margin: 0;
+      padding: 32px;
+      color: #2c2721;
+    }
+    .card {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #fbf9f4;
+      border: 1px solid #d9d1c3;
+      border-radius: 12px;
+      padding: 24px;
+    }
+    h1 { font-size: 20px; margin: 0 0 8px; }
+    .desc { font-size: 14px; color: #6b6257; margin-bottom: 16px; }
+    .arena {
+      position: relative;
+      height: 260px;
+      border: 1px dashed #c8bfb0;
+      border-radius: 8px;
+      background: #f2efe9;
+      margin-bottom: 16px;
+    }
+    .target-btn {
+      position: absolute;
+      min-width: 110px;
+      height: 44px;
+      border: 1px solid #9e8660;
+      border-radius: 6px;
+      background: #faeed7;
+      color: #2c2721;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .target-btn:hover { background: #f4e2bf; }
+    .row { display: flex; gap: 10px; }
+    .other-btn {
+      flex: 1;
+      height: 42px;
+      border: 1px solid #cfc7b8;
+      border-radius: 6px;
+      background: #f5f2eb;
+      cursor: pointer;
+    }
+    .status {
+      margin-top: 16px;
+      padding: 12px;
+      border-radius: 6px;
+      background: #efeae0;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>버튼 위치 랜덤 테스트 페이지</h1>
+    <p class="desc">새로고침할 때마다 아래 점선 영역 안에서 "참여" 버튼 위치가 무작위로 바뀝니다.</p>
+    <div class="arena" id="arena">
+      <button type="button" class="target-btn" id="join-btn">참여</button>
+    </div>
+    <div class="row">
+      <button type="button" class="other-btn" onclick="setStatus('부속 선택됨')">부속</button>
+      <button type="button" class="other-btn" onclick="setStatus('늦참 선택됨')">늦참</button>
+      <button type="button" class="other-btn" onclick="setStatus('미참 선택됨')">미참</button>
+    </div>
+    <div class="status" id="status">대기 중: 버튼을 클릭하면 결과가 여기에 표시됩니다.</div>
+  </div>
+  <script>
+    const arena = document.getElementById("arena");
+    const joinBtn = document.getElementById("join-btn");
+    const statusEl = document.getElementById("status");
+    function randomizePosition() {
+      const maxX = arena.clientWidth - joinBtn.offsetWidth - 16;
+      const maxY = arena.clientHeight - joinBtn.offsetHeight - 16;
+      joinBtn.style.left = Math.max(8, Math.floor(Math.random() * maxX)) + "px";
+      joinBtn.style.top = Math.max(8, Math.floor(Math.random() * maxY)) + "px";
+    }
+    function setStatus(msg) {
+      statusEl.textContent = `[${new Date().toLocaleTimeString("ko-KR")}] ${msg}`;
+    }
+    joinBtn.addEventListener("click", () => setStatus("성공: '참여' 버튼 클릭이 정상 처리되었습니다."));
+    randomizePosition();
+  </script>
+</body>
+</html>
