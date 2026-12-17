@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=500&color=4169E1&center=true&vCenter=true&width=1100&height=130&lines=WEB+BUTTON+TESTER;DOM+BASED+%7C+PLAYWRIGHT+%7C+GUI;RANDOM+LAYOUT+%26+REPEAT+TEST" alt="Web Button Tester" />
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans+KR&weight=700&size=42&pause=700&color=4169E1&center=true&vCenter=true&width=1100&height=130&lines=%EC%9B%B9+%EB%B2%84%ED%8A%BC+%EB%8F%99%EC%9E%91+%ED%85%8C%EC%8A%A4%ED%8A%B8;WEB+BUTTON+TESTER" alt="Web Button Tester" />
 
 <br/>
 
@@ -114,3 +114,8 @@ web-button-tester/
 
 * 이 도구는 **본인이 소유하거나 테스트 권한을 가진 웹사이트의 UI/기능 검증**을 위해 제작되었습니다.
 * 타인의 서비스에 무단으로 자동화 요청을 보내거나 이용약관을 위반하는 용도로 사용하지 마세요.
+---
+
+<div align="center">
+  <sub>Built with <b>Google Antigravity</b></sub>
+</div>
