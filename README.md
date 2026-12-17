@@ -1,31 +1,28 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=500&color=4169E1&center=true&vCenter=true&width=1100&height=130&lines=PROJECT+NOVA+2026;FAST+%7C+LIGHTWEIGHT+%7C+OPEN+SOURCE;BUILT+FOR+DEVELOPERS" alt="Project Nova 2026" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=500&color=4169E1&center=true&vCenter=true&width=1100&height=130&lines=WEB+BUTTON+TESTER;DOM+BASED+%7C+PLAYWRIGHT+%7C+GUI;RANDOM+LAYOUT+%26+REPEAT+TEST" alt="Web Button Tester" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/Status-ACTIVE-4169E1?style=for-the-badge&labelColor=1A1A1A" />
-<img src="https://img.shields.io/badge/Version-v1.0--2026-1A1A1A?style=for-the-badge&labelColor=4169E1" />
+<img src="https://img.shields.io/badge/Status-WORKING-4169E1?style=for-the-badge&labelColor=1A1A1A" />
+<img src="https://img.shields.io/badge/Version-v1.0.0-1A1A1A?style=for-the-badge&labelColor=4169E1" />
 <img src="https://img.shields.io/badge/Platform-Windows_10%2F11-4169E1?style=for-the-badge&labelColor=1A1A1A" />
-<img src="https://img.shields.io/badge/Stack-TypeScript_%2B_Node.js-1A1A1A?style=for-the-badge&labelColor=4169E1" />
-<img src="https://img.shields.io/badge/Auto_Update-4169E1?style=for-the-badge&labelColor=1A1A1A" />
-<img src="https://img.shields.io/badge/License-MIT-1A1A1A?style=for-the-badge&labelColor=4169E1" />
+<img src="https://img.shields.io/badge/Stack-Python_%2B_Playwright-1A1A1A?style=for-the-badge&labelColor=4169E1" />
+<img src="https://img.shields.io/badge/UI-Tkinter_GUI-4169E1?style=for-the-badge&labelColor=1A1A1A" />
+<img src="https://img.shields.io/badge/Release-EXE_Included-1A1A1A?style=for-the-badge&labelColor=4169E1" />
 
 </div>
 
 <br/>
 
-# ⚡ PROJECT NOVA 2026
+<div align="center">
 
-**Fast, Lightweight, Open Source.**
+[![Download WebButtonTester.exe](https://img.shields.io/badge/DOWNLOAD-WebButtonTester.exe-4169E1?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/choiyun-s/web-button-tester/releases/download/v1.0.0/WebButtonTester.exe)
+[![Releases](https://img.shields.io/badge/RELEASES-v1.0.0-1A1A1A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/choiyun-s/web-button-tester/releases/tag/v1.0.0)
 
-Works on Windows 10/11. Built with TypeScript + Node.js.
+</div>
 
 ---
-
-## 🔗 Download
-
-[![Download Project Nova](https://img.shields.io/badge/DOWNLOAD-HERE-4169E1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)   
 
 ⭐
 
