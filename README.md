@@ -19,6 +19,16 @@
 
 ---
 
+## 다운로드 (`.exe` 실행 파일)
+
+Python 설치 없이 바로 실행하려면 **Releases** 페이지에서 `WebButtonTester.exe`를 내려받아 더블클릭으로 실행하세요.
+
+* **최신 릴리스:** https://github.com/choiyun-s/web-button-tester/releases/tag/v1.0.0
+* **직접 다운로드:** https://github.com/choiyun-s/web-button-tester/releases/download/v1.0.0/WebButtonTester.exe
+* **SHA-256:** `DC42F2FFC142EAB7B9EACB65F3D9CC4271C3FC96B3652FF09FEA602D0D10EE0D`
+
+---
+
 ## 빠른 시작 (Python 환경)
 
 ### 1. 패키지 및 브라우저 설치
