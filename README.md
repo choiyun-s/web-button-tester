@@ -24,7 +24,6 @@
 
 ---
 
-⭐
 
 # Web Button Tester (웹 버튼 동작 테스트 도구)
 
